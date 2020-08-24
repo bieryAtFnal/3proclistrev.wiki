@@ -16,3 +16,4 @@ Here are the agreements that we reached in our discussion on 24-Aug-2020:
 1. We will defer Serialization of Messages until later.
 1. We will defer templated interface methods until later.
 1. We will use an existing technology for the underlying transport.  We will discuss the choice for the initial technology at our next meeting.
+1. We will not use a Fanout module in the Generator process, but rather have two Queues and two instances of the network-communication DAQModule.  This is in line with re-using the existing "generator" DAQModule.  We may want to explore the performance of a Fanout module sometime in the future, but that is deferred for now.

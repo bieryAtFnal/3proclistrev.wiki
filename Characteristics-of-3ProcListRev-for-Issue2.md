@@ -1,6 +1,6 @@
 Notes, 24-Aug-2020, Kurt; for Phil, John, Marco, Eric, and myself.
 
-In our initial discussion of a development interval starting in late August 2020, we agreed to target a 3-process _listrev_ example (_listrev3P_? _3ProcListRev_?).  That is, an example system that has the three DAQModules from the _listrev_ example (link) running in three different processes (recall that the original example had them all running in one process).
+In our initial discussion of a development interval starting in late August 2020, we agreed to target a 3-process _listrev_ example (_listrev3P_? _3ProcListRev_?).  That is, an example system that has the three DAQModules from the _listrev_ example (link) running in three different processes (recall that the original example had all of them running in one process).
 
 Here are the agreements that we reached in our discussion on 24-Aug-2020:
 1. The three processes will re-use the DAQModules from the _listrev_ package.
@@ -11,3 +11,6 @@ Here are the agreements that we reached in our discussion on 24-Aug-2020:
     1. The Configure transition should be executed on the X process first, the Y process second, and the Z process third.  (This needs to be specified.  X, Y, and Z are some combination of Generator, Reverser, and Validator.)
     1. The Start transition should be executed by the Validator process first, the Reverser process second, and the Generator process last.
     1. The Stop transition should be executed in the opposite order of the Start transition.
+1. We will defer Serialization of Messages until later.
+1. We will defer templated interface methods until later.
+1. We will use an existing technology for the underlying transport.  We will discuss the choice for the initial technology at our next meeting.

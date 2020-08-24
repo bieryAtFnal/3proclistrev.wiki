@@ -11,6 +11,8 @@ Here are the agreements that we reached in our discussion on 24-Aug-2020:
     1. The Configure transition should be executed on the X process first, the Y process second, and the Z process third.  (This needs to be specified.  X, Y, and Z are some combination of Generator, Reverser, and Validator.)
     1. The Start transition should be executed by the Validator process first, the Reverser process second, and the Generator process last.
     1. The Stop transition should be executed in the opposite order of the Start transition.
+1. We will provide JSON configuration files for the 3 processes in the example.
+1. [to be confirmed] We will defer consideration of the new configuration components and new state transitions described recently by Brett until those elements have been discussed and fully approved by the CCM group.
 1. We will defer Serialization of Messages until later.
 1. We will defer templated interface methods until later.
 1. We will use an existing technology for the underlying transport.  We will discuss the choice for the initial technology at our next meeting.
